@@ -5,4 +5,4 @@ Hérna er videóið
 
 
 ég náði að taka mynd með myndavélini 
-En myndin 
+En myndin eidist 
